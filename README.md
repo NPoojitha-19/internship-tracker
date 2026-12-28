@@ -24,7 +24,10 @@ Needs Node 18+ and MongoDB (local or Atlas).
 Open http://localhost:5173. Run tests with `cd server && npm test`.
 
 ## Screenshots
-TODO
+
+### Internship Tracker Dashboard
+
+![Internship Tracker Dashboard](screenshots/internship-tracker.png)
 
 ## Known limitations
 No login (all users share one list), no pagination, no editing of company/role/deadline/notes in the UI, no frontend tests.
